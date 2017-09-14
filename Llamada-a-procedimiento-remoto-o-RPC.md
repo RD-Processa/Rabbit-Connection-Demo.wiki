@@ -23,4 +23,4 @@ Este escenario corresponde con el código de ejemplo modificado algunos nombres:
 - RabbitClient implementa una conexión básica y sin control de excepciones contra el servidor de AMQP.
 - ConnectionFactory es la clase del SDK de RabbitMQ que permite la conexión con el Broker.
 
-> NOTA: Los servicios expuestos en estos ejemplos establecen el valor de la propiedad **Type** en el encabezado del mensaje al valor del routingKey suministrado en los datos de conexión. Si utiliza otras librerías de conexión, **_asegúrese de especificar este valor_**. De lo contrario obtendrá un error de Timeout en la conexión. 
+> :heavy_exclamation_mark: NOTA: Los servicios expuestos en estos ejemplos establecen el valor de la propiedad **_Type_** en el encabezado del mensaje al valor del routingKey suministrado en los datos de conexión. Si utiliza otras librerías de conexión, **_asegúrese de especificar este valor_**. De lo contrario obtendrá un error de Timeout en la conexión. 
