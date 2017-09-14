@@ -1,0 +1,13 @@
+[RPC using the .NET client](https://www.rabbitmq.com/tutorials/tutorial-six-dotnet.html)
+
+[RPC using the Java client](https://www.rabbitmq.com/tutorials/tutorial-six-java.html)
+
+[RabbitMQ and AMQP glossary and concepts](https://www.cloudamqp.com/blog/2017-07-25-RabbitMQ-and-AMQP-concepts-glossary.html)
+
+[Advanced Message Queuing Protocol](https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol)
+
+[Understanding AMQP 1.0](https://www.youtube.com/watch?v=SXZJau292Uw)
+
+[RabbitMQ Client Libraries and Features](https://www.rabbitmq.com/clients.html)
+
+[RabbitMQ Clients & Developer Tools](https://www.rabbitmq.com/devtools.html)
