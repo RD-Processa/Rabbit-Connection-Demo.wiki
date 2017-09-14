@@ -1,9 +1,9 @@
 ### Índice
 
-[Conceptos básicos](./Inicio)
+1. [Conceptos básicos](./Inicio)
 
-[Flujo de un mensaje](./Flujo-de-un-mensaje)
+2. [Flujo de un mensaje](./Flujo-de-un-mensaje)
 
-[Actores](./Actores)
+3. [Actores](./Actores)
 
-[¿Cómo consumir nuestros servicios?](./Llamada-a-procedimiento-remoto-o-RPC)
+4. [¿Cómo consumir nuestros servicios?](./Llamada-a-procedimiento-remoto-o-RPC)
