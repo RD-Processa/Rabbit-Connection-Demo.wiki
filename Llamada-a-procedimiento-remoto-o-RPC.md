@@ -17,7 +17,7 @@ AMQP puede funcionar de forma síncrona al igual que de forma asíncrona. Para i
 7. El Subscriber está a la espera de peticiones en esa cola. Cuando llega una petición, realiza la tarea (obtiene el saldo) y envía un mensaje con el resultado de nuevo al cliente, utilizando la cola de definida en el campo **reply_to** del mensaje con la solicitud.
 8. El Publisher espera en la cola de callback o de devolución de llamada por la respuesta. Cuando llega un mensaje, comprueba el valor de la propiedad **correlation_id** para verificar que coincide con el valor de la petición inicial de tal manera que puede estar seguro que se trata de la respuesta a su solicitud.
 
-Este escenario corresponde con el código de ejemplo modificado algunos nombres:
+Este escenario corresponde con el [código de ejemplo](https://github.com/RD-Processa/Rabbit-Connection-Demo/blob/master/README.md) modificado algunos nombres:
 - DummyRequest representa los datos de la solicitud.
 - DummyResponse representa los datos de la respuesta.
 - RabbitClient implementa una conexión básica y sin control de excepciones contra el servidor de AMQP.
