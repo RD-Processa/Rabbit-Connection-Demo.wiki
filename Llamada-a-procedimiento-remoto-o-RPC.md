@@ -2,7 +2,7 @@
 
 ## Llamada a procedimiento remoto o RPC
 
-Se trata de un  protocolo definido para que un programa o servicio pueda solicitar información a otro programa o servicio ubicado en otro equipo, probablemente en otra una red, sin tener que comprender los detalles de implementación de dicha red. 
+[RPC-Remote Procedure Call](https://en.wikipedia.org/wiki/Remote_procedure_call) se trata de un  protocolo definido para que un programa o servicio pueda solicitar información a otro programa o servicio ubicado en otro equipo, probablemente en otra una red, sin tener que comprender los detalles de implementación de dicha red. 
 
 RPC utiliza el  modelo de cliente-servidor. El programa solicitante (Publisher) hace las veces de cliente y el servicio que proporciona la respuesta (Subscriber) cumple el rol de servidor. RPC funciona como una operación sincrónica que requiere que el programa solicitante “espere” hasta se devuelva los resultados de la operación. 
 
