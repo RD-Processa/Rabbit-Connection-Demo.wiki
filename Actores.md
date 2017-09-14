@@ -1,3 +1,5 @@
+### Actores
+
 Repasemos los actores que hemos mencionado hasta aquí. Utilizaremos los nombres ingles como referencia del estándar de la industria:
 
 - **Publisher**: La aplicación que envía los mensajes.
