@@ -1,6 +1,6 @@
 ### Índice
 
-[Conceptos básicos](./)
+[Conceptos básicos](./Inicio)
 
 [Flujo de un mensaje](./Flujo-de-un-mensaje)
 
