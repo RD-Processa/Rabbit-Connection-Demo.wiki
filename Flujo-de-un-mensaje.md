@@ -1,3 +1,5 @@
+## Flujo de un mensaje
+
 1. El productor o **publisher **publica un mensaje a un intercambio o exchange.
 2. El intercambio o exchange recibe el mensaje y ahora es responsable del enrutamiento del mensaje.
 3. El intercambio o **exchange  **extrae las claves de enrutamiento o “**routing keys**” definidos en el mensaje como atributos del mismo.
