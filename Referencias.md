@@ -8,8 +8,8 @@
 
 [Advanced Message Queuing Protocol](https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol)
 
-[Understanding AMQP 1.0](https://www.youtube.com/watch?v=SXZJau292Uw)
+:tv: [Understanding AMQP 1.0](https://www.youtube.com/watch?v=SXZJau292Uw)
 
-[RabbitMQ Client Libraries and Features](https://www.rabbitmq.com/clients.html)
+:computer: [RabbitMQ Client Libraries and Features](https://www.rabbitmq.com/clients.html)
 
-[RabbitMQ Clients & Developer Tools](https://www.rabbitmq.com/devtools.html)
+:computer: [RabbitMQ Clients & Developer Tools](https://www.rabbitmq.com/devtools.html)
