@@ -11,3 +11,5 @@ Un mensaje puede incluir cualquier tipo de información, desde simple texto hast
 ![](https://github.com/RD-Processa/Rabbit-Connection-Demo/blob/master/BasicView.PNG)
 
 Los mensajes no se publican directamente a una cola, en su lugar, el “Publisher” envía los mensajes a un “**exchange**”. Este intercambio o exchange, es el responsable del enrutamiento de los mensajes a las diferentes colas. Un intercambio o exchange acepta la solicitud del “publisher” y la enruta a las colas de mensajes con la ayuda de enlaces o “**bindings**” y claves de enrutamiento o “**routing keys**”. Un enlace o “binding” es la definición de conexión entre una cola o “**queue**” y un intercambio o “exchange”.
+
+![](https://github.com/RD-Processa/Rabbit-Connection-Demo/blob/master/BrokerView.PNG)
