@@ -29,3 +29,7 @@
 ### HTTP status codes
 
 [List of HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+### Misc
+
+[Codificación municipios - DANE](http://quimbaya.banrep.gov.co/servicios/saf2/BRCiudadesDane.html)
