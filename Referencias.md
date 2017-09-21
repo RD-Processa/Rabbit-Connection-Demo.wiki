@@ -13,3 +13,10 @@
 :computer: [RabbitMQ Client Libraries and Features](https://www.rabbitmq.com/clients.html)
 
 :computer: [RabbitMQ Clients & Developer Tools](https://www.rabbitmq.com/devtools.html)
+
+### Generación de valores aleatorios en Java y .NET (CorrelationalId)
+
+[Clase UUID](http://docs.oracle.com/javase/8/docs/api/java/util/UUID.html)
+
+[Estructura GUID](https://msdn.microsoft.com/en-us/library/system.guid(v=vs.110).aspx)
+
