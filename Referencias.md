@@ -25,3 +25,7 @@
 [Java: Jackson](https://www.tutorialspoint.com/jackson/index.htm)
 
 [.NET: Newtonsoft](https://www.newtonsoft.com)
+
+### HTTP status codes
+
+[List of HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
