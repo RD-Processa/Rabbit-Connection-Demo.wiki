@@ -12,10 +12,10 @@ AMQP puede funcionar de forma síncrona al igual que de forma asíncrona. Para i
 2. El Publisher crea una instancia de la clase Request y establece el valor de la propiedad DocNumber.
 3. El Publisher con los datos suministrados se conecta al servidor de AMQP (usuario, clave, vhost).
 4. El Publisher crea una cola de callback o cola de devolución de llamada, que se utilizará exclusivamente por el Broker para entregar a través de esta la respuesta generada por el Subscriber.
-5. El Publisher envía el mensaje (Request) agregando dos propiedades al mismo: **reply_to**,  que corresponde al nombre de la cola de callback del punto anterior y **correlation_id**, que corresponde con un valor único que se utilizar para identificar cada petición. Los datos del mensaje (Request) se envian serializados en formato JSON.
+5. El Publisher envía el mensaje (Request) agregando dos propiedades al mismo: **reply_to**,  que corresponde al nombre de la cola de callback del punto anterior y **correlation_id**, que corresponde con un valor único que se utilizar para identificar cada petición. Los datos del mensaje (Request) se envian serializados en formato `JSON`.
 6. El mensaje se envía a una cola de tipo **rpc_queue **(crear esta cola es responsabilidad del Subscriber).
 7. El Subscriber está a la espera de peticiones en esa cola. Cuando llega una petición, realiza la tarea (obtiene el saldo) y envía un mensaje con el resultado de nuevo al cliente, utilizando la cola de definida en el campo **reply_to** del mensaje con la solicitud.
-8. El Publisher espera en la cola de callback o de devolución de llamada por la respuesta. Cuando llega un mensaje, comprueba el valor de la propiedad **correlation_id** para verificar que coincide con el valor de la petición inicial de tal manera que puede estar seguro que se trata de la respuesta a su solicitud. Los datos se devuelven serializados en formato JSON.
+8. El Publisher espera en la cola de callback o de devolución de llamada por la respuesta. Cuando llega un mensaje, comprueba el valor de la propiedad **correlation_id** para verificar que coincide con el valor de la petición inicial de tal manera que puede estar seguro que se trata de la respuesta a su solicitud. Los datos se devuelven serializados en formato `JSON`.
 
 Este escenario corresponde con el [código de ejemplo](https://github.com/RD-Processa/Rabbit-Connection-Demo/blob/master/README.md) modificado algunos nombres:
 - DummyRequest representa los datos de la solicitud.
